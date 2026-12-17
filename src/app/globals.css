@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --bg-warm: #faf7f2;
+  --surface: #ffffff;
+  --surface-tint: #fffbeb;
+  --border-warm: #e7dfd1;
+  --text-main: #1c1917;
+  --text-muted: #57534e;
+  --accent-saffron: #b45309;
+  --accent-gold: #d97706;
+  --accent-deep: #7c2d12;
+}
+
+body {
+  background-color: var(--bg-warm);
+  color: var(--text-main);
+  font-family: var(--font-sans), "Noto Sans Tamil", "Nirmala UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
